@@ -1,0 +1,80 @@
+# Dictofon: AI Voice Recorder
+
+> Free voice recorder, local transcription and offline dictation. No subscription or cloud minute quota. App Store ID 6755906319. Productivity / Utilities.
+
+- [Download Dictofon](https://apps.apple.com/us/app/id6755906319)
+- [Full privacy policy](https://github.com/artemleonich/Recorder/blob/main/PrivacyPolicy.md)
+- [Sitemap](https://artemleonich.github.io/dictofon-support/sitemap.xml)
+- Support email hoodoos-runaway5l@icloud.com
+
+## Capabilities and limits
+
+- Record on iPhone, iPad, Apple Watch and Mac. Watch recordings transfer to iPhone for transcription. The Watch does not run the speech models.
+- iOS or iPadOS 26+. The app interface is English, Russian and Simplified Chinese. Website translations are separate from app and speech support.
+- Parakeet recognizes 25 European languages offline after installation. GigaAM 4 is the dedicated Russian speech model. The app uses several GB. An optional language pack is about 630 MB.
+- Built-in speech recognition, speaker separation, summaries, recording Q&A and dictation work on device. Summaries and chat need at least 8 GB RAM and the app open. Transcription, speaker labels, key excerpts and the keyboard do not share that memory minimum.
+- Background recording, bookmarks, editable text, speaker names, phrase playback, replacement dictionary, folders, tags, iPhone Duo book mode and Apple Reminders.
+- iOS keyboard modes include Auto, Parakeet only and Russian. The app handles the microphone. Full Access enables local exchange of phrases, levels and controls. Pause to insert at the cursor in compatible fields. Secure fields and some apps block custom keyboards. The receiving app gets the inserted text. On Mac paste dictated text with Command-V.
+- Import audio, video and saved Ogg/Opus voice messages including those from Telegram or WhatsApp. Export audio, TXT, PDF, Markdown, SRT and VTT.
+- Face ID, Touch ID or passcode on compatible devices. iCloud sync is optional. Separate opt-in Mac providers and connected agents can receive selected text and context. Downloads, sharing and sync may use the network. Check consent and retention rules before recording.
+
+## Published pages
+
+- [Dictofon · Offline voice recorder & AI notes](https://artemleonich.github.io/dictofon-support/)
+- [Dictofon · Support · US](https://artemleonich.github.io/dictofon-support/support.html)
+- [Dictofon · Privacy · US](https://artemleonich.github.io/dictofon-support/privacy.html)
+- [Dictofon · Offline dictaphone & AI minutes](https://artemleonich.github.io/dictofon-support/en-gb/)
+- [Dictofon · Support · UK](https://artemleonich.github.io/dictofon-support/en-gb/support.html)
+- [Dictofon · Privacy · UK](https://artemleonich.github.io/dictofon-support/en-gb/privacy.html)
+- [Dictofon · Private voice notes & transcription](https://artemleonich.github.io/dictofon-support/en-ca/)
+- [Dictofon · Support · CA](https://artemleonich.github.io/dictofon-support/en-ca/support.html)
+- [Dictofon · Privacy · CA](https://artemleonich.github.io/dictofon-support/en-ca/privacy.html)
+- [Dictofon · Offline voice memos & dictation](https://artemleonich.github.io/dictofon-support/en-au/)
+- [Dictofon · Support · AU](https://artemleonich.github.io/dictofon-support/en-au/support.html)
+- [Dictofon · Privacy · AU](https://artemleonich.github.io/dictofon-support/en-au/privacy.html)
+- [Dictofon · KI-Diktiergerät offline und privat](https://artemleonich.github.io/dictofon-support/de/)
+- [Dictofon · Hilfe](https://artemleonich.github.io/dictofon-support/de/support.html)
+- [Dictofon · Datenschutz](https://artemleonich.github.io/dictofon-support/de/privacy.html)
+- [Dictofon · Grabadora de voz IA sin conexión](https://artemleonich.github.io/dictofon-support/es/)
+- [Dictofon · Soporte · ES](https://artemleonich.github.io/dictofon-support/es/support.html)
+- [Dictofon · Privacidad · ES](https://artemleonich.github.io/dictofon-support/es/privacy.html)
+- [Dictofon · Grabadora de voz IA offline en México](https://artemleonich.github.io/dictofon-support/es-mx/)
+- [Dictofon · Soporte · MX](https://artemleonich.github.io/dictofon-support/es-mx/support.html)
+- [Dictofon · Privacidad · MX](https://artemleonich.github.io/dictofon-support/es-mx/privacy.html)
+- [Dictofon · Dictaphone IA hors ligne](https://artemleonich.github.io/dictofon-support/fr/)
+- [Dictofon · Assistance · FR](https://artemleonich.github.io/dictofon-support/fr/support.html)
+- [Dictofon · Confidentialité · FR](https://artemleonich.github.io/dictofon-support/fr/privacy.html)
+- [Dictofon · Enregistreur vocal et notes au Canada](https://artemleonich.github.io/dictofon-support/fr-ca/)
+- [Dictofon · Soutien · CA](https://artemleonich.github.io/dictofon-support/fr-ca/support.html)
+- [Dictofon · Confidentialité · CA](https://artemleonich.github.io/dictofon-support/fr-ca/privacy.html)
+- [Dictofon · Registratore IA offline e dettatura](https://artemleonich.github.io/dictofon-support/it/)
+- [Dictofon · Assistenza · IT](https://artemleonich.github.io/dictofon-support/it/support.html)
+- [Dictofon · Privacy · IT](https://artemleonich.github.io/dictofon-support/it/privacy.html)
+- [Dictofon · Offline dictafoon en spraak naar tekst](https://artemleonich.github.io/dictofon-support/nl/)
+- [Dictofon · Hulp · NL](https://artemleonich.github.io/dictofon-support/nl/support.html)
+- [Dictofon · Privacy · NL](https://artemleonich.github.io/dictofon-support/nl/privacy.html)
+- [Dictofon · Dyktafon AI i transkrypcja offline](https://artemleonich.github.io/dictofon-support/pl/)
+- [Dictofon · Pomoc](https://artemleonich.github.io/dictofon-support/pl/support.html)
+- [Dictofon · Prywatność](https://artemleonich.github.io/dictofon-support/pl/privacy.html)
+- [Dictofon · Gravador de voz com IA offline](https://artemleonich.github.io/dictofon-support/pt-br/)
+- [Dictofon · Suporte](https://artemleonich.github.io/dictofon-support/pt-br/support.html)
+- [Dictofon · Privacidade](https://artemleonich.github.io/dictofon-support/pt-br/privacy.html)
+- [Dictofon · Диктофон с ИИ и голосовой ввод офлайн](https://artemleonich.github.io/dictofon-support/ru/)
+- [Dictofon · Поддержка](https://artemleonich.github.io/dictofon-support/ru/support.html)
+- [Dictofon · Приватность](https://artemleonich.github.io/dictofon-support/ru/privacy.html)
+- [Dictofon · 离线 AI 录音、转写与语音键盘](https://artemleonich.github.io/dictofon-support/zh-hans/)
+- [Dictofon · 支持](https://artemleonich.github.io/dictofon-support/zh-hans/support.html)
+- [Dictofon · 隐私](https://artemleonich.github.io/dictofon-support/zh-hans/privacy.html)
+- [Dictofon · オフライン録音と話者別の文字起こし](https://artemleonich.github.io/dictofon-support/ja/)
+- [Dictofon · サポート](https://artemleonich.github.io/dictofon-support/ja/support.html)
+- [Dictofon · プライバシー](https://artemleonich.github.io/dictofon-support/ja/privacy.html)
+- [Dictofon · 오프라인 AI 녹음과 음성 키보드](https://artemleonich.github.io/dictofon-support/ko/)
+- [Dictofon · 지원](https://artemleonich.github.io/dictofon-support/ko/support.html)
+- [Dictofon · 개인정보](https://artemleonich.github.io/dictofon-support/ko/privacy.html)
+- [Dictofon · Çevrimdışı ses kaydı ve dikte](https://artemleonich.github.io/dictofon-support/tr/)
+- [Dictofon · Destek](https://artemleonich.github.io/dictofon-support/tr/support.html)
+- [Dictofon · Gizlilik](https://artemleonich.github.io/dictofon-support/tr/privacy.html)
+- [Private offline AI voice recorder for iPhone | Dictofon](https://artemleonich.github.io/dictofon-support/guides/offline-ai-voice-recorder-iphone.html)
+- [Set up an offline iPhone voice keyboard | Dictofon](https://artemleonich.github.io/dictofon-support/guides/offline-voice-keyboard-iphone.html)
+- [Transcribe Telegram & WhatsApp voice notes offline | iOS](https://artemleonich.github.io/dictofon-support/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon vs Otter, Plaud Note and Voice Memos (2026)](https://artemleonich.github.io/dictofon-support/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
