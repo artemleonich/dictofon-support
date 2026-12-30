@@ -7,6 +7,9 @@
 - [Sitemap](https://artemleonich.github.io/dictofon-support/sitemap.xml)
 - Support email hoodoos-runaway5l@icloud.com
 
+- Artem Leonov. On 2026-12-29 the iOS App Store listing showed 3.2.1. iOS 3.3.0 (35) and Mac 1.2 (5) are preview versions.
+- Requires iOS, iPadOS, watchOS or macOS 26 or later on the respective platform.
+
 ## Capabilities and limits
 
 - Record on iPhone, iPad, Apple Watch and Mac. Watch recordings transfer to iPhone for transcription. The Watch does not run the speech models.
@@ -15,6 +18,8 @@
 - Built-in speech recognition, speaker separation, summaries, recording Q&A and dictation work on device. Summaries and chat need at least 8 GB RAM and the app open. Transcription, speaker labels, key excerpts and the keyboard do not share that memory minimum.
 - Background recording, bookmarks, editable text, speaker names, phrase playback, replacement dictionary, folders, tags, iPhone Duo book mode and Apple Reminders.
 - iOS keyboard modes include Auto, Parakeet only and Russian. The app handles the microphone. Full Access enables local exchange of phrases, levels and controls. Pause to insert at the cursor in compatible fields. Secure fields and some apps block custom keyboards. The receiving app gets the inserted text. On Mac paste dictated text with Command-V.
+- Preview only, iOS 3.3.0 (35). In Dictofon 3.3.0, allow microphone use and Live Activities. With App Lock off, add Dictate Anywhere to Control Center. Select the Dictofon keyboard in a chat, run the control and close Control Center. Wait for Listening. Pause briefly between phrases and tap Stop when finished.
+- iOS 3.3.0 (35) preview. Tap the keyboard icon at the top right of the recording screen. It opens setup if needed. While dictating, tap pause in the middle of the keyboard. After 45 seconds of silence, dictation pauses automatically. During this pause the microphone can stay on for up to 10 minutes. New speech is neither saved nor transcribed. The previous phrase may finish processing. Tap the triangle on the keyboard to resume. Tap Stop to switch the microphone off immediately. Pausing from Control Center also switches it off.
 - Import audio, video and saved Ogg/Opus voice messages including those from Telegram or WhatsApp. Export audio, TXT, PDF, Markdown, SRT and VTT.
 - Face ID, Touch ID or passcode on compatible devices. iCloud sync is optional. Separate opt-in Mac providers and connected agents can receive selected text and context. Downloads, sharing and sync may use the network. Check consent and retention rules before recording.
 
@@ -74,7 +79,78 @@
 - [Dictofon · Çevrimdışı ses kaydı ve dikte](https://artemleonich.github.io/dictofon-support/tr/)
 - [Dictofon · Destek](https://artemleonich.github.io/dictofon-support/tr/support.html)
 - [Dictofon · Gizlilik](https://artemleonich.github.io/dictofon-support/tr/privacy.html)
+
+## Localized guides
+
 - [Private offline AI voice recorder for iPhone | Dictofon](https://artemleonich.github.io/dictofon-support/guides/offline-ai-voice-recorder-iphone.html)
 - [Set up an offline iPhone voice keyboard | Dictofon](https://artemleonich.github.io/dictofon-support/guides/offline-voice-keyboard-iphone.html)
 - [Transcribe Telegram & WhatsApp voice notes offline | iOS](https://artemleonich.github.io/dictofon-support/guides/transcribe-telegram-whatsapp-voice-messages.html)
 - [Dictofon vs Otter, Plaud Note and Voice Memos (2026)](https://artemleonich.github.io/dictofon-support/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Record an interview offline on your iPhone](https://artemleonich.github.io/dictofon-support/en-gb/guides/offline-ai-voice-recorder-iphone.html)
+- [Set up private dictation in an iPhone chat](https://artemleonich.github.io/dictofon-support/en-gb/guides/offline-voice-keyboard-iphone.html)
+- [Turn a WhatsApp or Telegram voice note into text](https://artemleonich.github.io/dictofon-support/en-gb/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Four recording options for iPhone interviews in 2026](https://artemleonich.github.io/dictofon-support/en-gb/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Take meeting notes offline on iPhone](https://artemleonich.github.io/dictofon-support/en-ca/guides/offline-ai-voice-recorder-iphone.html)
+- [Dictate in a chat with the Dictofon iPhone keyboard](https://artemleonich.github.io/dictofon-support/en-ca/guides/offline-voice-keyboard-iphone.html)
+- [Transcribe Telegram and WhatsApp audio on iPhone](https://artemleonich.github.io/dictofon-support/en-ca/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Recording apps and Plaud Note for meetings in 2026](https://artemleonich.github.io/dictofon-support/en-ca/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Record and transcribe a meeting offline on iPhone](https://artemleonich.github.io/dictofon-support/en-au/guides/offline-ai-voice-recorder-iphone.html)
+- [Use an offline voice keyboard in iPhone messages](https://artemleonich.github.io/dictofon-support/en-au/guides/offline-voice-keyboard-iphone.html)
+- [Read a long WhatsApp or Telegram voice message](https://artemleonich.github.io/dictofon-support/en-au/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Recording offline in 2026 — four options compared](https://artemleonich.github.io/dictofon-support/en-au/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Gespräche auf dem iPhone offline aufnehmen](https://artemleonich.github.io/dictofon-support/de/guides/offline-ai-voice-recorder-iphone.html)
+- [Die Offline-Sprachtastatur auf dem iPhone einrichten](https://artemleonich.github.io/dictofon-support/de/guides/offline-voice-keyboard-iphone.html)
+- [Telegram und WhatsApp auf dem iPhone transkribieren](https://artemleonich.github.io/dictofon-support/de/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note und Apple Sprachmemos](https://artemleonich.github.io/dictofon-support/de/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Cómo grabar una reunión sin conexión en el iPhone](https://artemleonich.github.io/dictofon-support/es/guides/offline-ai-voice-recorder-iphone.html)
+- [Teclado de voz sin conexión en el iPhone](https://artemleonich.github.io/dictofon-support/es/guides/offline-voice-keyboard-iphone.html)
+- [Transcribir audios de Telegram y WhatsApp en el iPhone](https://artemleonich.github.io/dictofon-support/es/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note y Notas de Voz](https://artemleonich.github.io/dictofon-support/es/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Grabar una junta sin internet en el iPhone](https://artemleonich.github.io/dictofon-support/es-mx/guides/offline-ai-voice-recorder-iphone.html)
+- [Cómo dictar mensajes sin internet en el iPhone](https://artemleonich.github.io/dictofon-support/es-mx/guides/offline-voice-keyboard-iphone.html)
+- [Convertir audios de WhatsApp y Telegram a texto](https://artemleonich.github.io/dictofon-support/es-mx/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Cuatro opciones para grabar juntas en 2026](https://artemleonich.github.io/dictofon-support/es-mx/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Enregistrer une réunion sur iPhone sans Internet](https://artemleonich.github.io/dictofon-support/fr/guides/offline-ai-voice-recorder-iphone.html)
+- [Configurer le clavier vocal hors ligne sur iPhone](https://artemleonich.github.io/dictofon-support/fr/guides/offline-voice-keyboard-iphone.html)
+- [Transcrire les vocaux Telegram et WhatsApp sur iPhone](https://artemleonich.github.io/dictofon-support/fr/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note et Dictaphone en 2026](https://artemleonich.github.io/dictofon-support/fr/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Enregistrer une rencontre hors ligne sur iPhone](https://artemleonich.github.io/dictofon-support/fr-ca/guides/offline-ai-voice-recorder-iphone.html)
+- [Dicter un message hors ligne sur iPhone](https://artemleonich.github.io/dictofon-support/fr-ca/guides/offline-voice-keyboard-iphone.html)
+- [Convertir un message WhatsApp ou Telegram en texte](https://artemleonich.github.io/dictofon-support/fr-ca/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Quatre outils pour enregistrer une rencontre en 2026](https://artemleonich.github.io/dictofon-support/fr-ca/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Come registrare una riunione su iPhone senza internet](https://artemleonich.github.io/dictofon-support/it/guides/offline-ai-voice-recorder-iphone.html)
+- [La tastiera vocale offline su iPhone](https://artemleonich.github.io/dictofon-support/it/guides/offline-voice-keyboard-iphone.html)
+- [Trascrivere vocali di Telegram e WhatsApp su iPhone](https://artemleonich.github.io/dictofon-support/it/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note e Memo Vocali](https://artemleonich.github.io/dictofon-support/it/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Een vergadering opnemen zonder internet op je iPhone](https://artemleonich.github.io/dictofon-support/nl/guides/offline-ai-voice-recorder-iphone.html)
+- [Offline dicteren met het toetsenbord op je iPhone](https://artemleonich.github.io/dictofon-support/nl/guides/offline-voice-keyboard-iphone.html)
+- [Spraakberichten van Telegram en WhatsApp uitschrijven](https://artemleonich.github.io/dictofon-support/nl/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note en Apple Dictafoon](https://artemleonich.github.io/dictofon-support/nl/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Jak nagrać spotkanie na iPhonie bez internetu](https://artemleonich.github.io/dictofon-support/pl/guides/offline-ai-voice-recorder-iphone.html)
+- [Klawiatura głosowa offline na iPhonie](https://artemleonich.github.io/dictofon-support/pl/guides/offline-voice-keyboard-iphone.html)
+- [Transkrypcja nagrań z Telegrama i WhatsAppa](https://artemleonich.github.io/dictofon-support/pl/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note i Dyktafon Apple](https://artemleonich.github.io/dictofon-support/pl/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Como gravar uma reunião offline no iPhone](https://artemleonich.github.io/dictofon-support/pt-br/guides/offline-ai-voice-recorder-iphone.html)
+- [Teclado de voz offline no iPhone](https://artemleonich.github.io/dictofon-support/pt-br/guides/offline-voice-keyboard-iphone.html)
+- [Transcrever áudios do Telegram e WhatsApp no iPhone](https://artemleonich.github.io/dictofon-support/pt-br/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note e Gravador da Apple](https://artemleonich.github.io/dictofon-support/pt-br/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [Как записать встречу на iPhone без интернета](https://artemleonich.github.io/dictofon-support/ru/guides/offline-ai-voice-recorder-iphone.html)
+- [Голосовая клавиатура на iPhone](https://artemleonich.github.io/dictofon-support/ru/guides/offline-voice-keyboard-iphone.html)
+- [Как расшифровать голосовое из Telegram или WhatsApp](https://artemleonich.github.io/dictofon-support/ru/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note и Диктофон Apple](https://artemleonich.github.io/dictofon-support/ru/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [如何在 iPhone 上离线录音并转写会议](https://artemleonich.github.io/dictofon-support/zh-hans/guides/offline-ai-voice-recorder-iphone.html)
+- [在 iPhone 上设置离线语音键盘](https://artemleonich.github.io/dictofon-support/zh-hans/guides/offline-voice-keyboard-iphone.html)
+- [在 iPhone 上转写 Telegram 和 WhatsApp 语音消息](https://artemleonich.github.io/dictofon-support/zh-hans/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon、Otter、Plaud Note 和苹果语音备忘录对比](https://artemleonich.github.io/dictofon-support/zh-hans/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [iPhone で会議をオフライン録音して文字にする](https://artemleonich.github.io/dictofon-support/ja/guides/offline-ai-voice-recorder-iphone.html)
+- [iPhone でオフライン音声キーボードを設定する](https://artemleonich.github.io/dictofon-support/ja/guides/offline-voice-keyboard-iphone.html)
+- [Telegram と WhatsApp の音声を文字にする](https://artemleonich.github.io/dictofon-support/ja/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon・Otter・Plaud Note・ボイスメモを比較](https://artemleonich.github.io/dictofon-support/ja/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [iPhone에서 인터넷 없이 회의 녹음하기](https://artemleonich.github.io/dictofon-support/ko/guides/offline-ai-voice-recorder-iphone.html)
+- [iPhone에서 오프라인 음성 키보드 설정하기](https://artemleonich.github.io/dictofon-support/ko/guides/offline-voice-keyboard-iphone.html)
+- [Telegram과 WhatsApp의 음성을 텍스트로 변환하기](https://artemleonich.github.io/dictofon-support/ko/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note, 음성 메모 비교](https://artemleonich.github.io/dictofon-support/ko/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)
+- [iPhone’da çevrimdışı toplantı kaydı nasıl alınır?](https://artemleonich.github.io/dictofon-support/tr/guides/offline-ai-voice-recorder-iphone.html)
+- [iPhone’da çevrimdışı sesli klavye](https://artemleonich.github.io/dictofon-support/tr/guides/offline-voice-keyboard-iphone.html)
+- [Telegram ve WhatsApp sesli mesajlarını yazıya dökün](https://artemleonich.github.io/dictofon-support/tr/guides/transcribe-telegram-whatsapp-voice-messages.html)
+- [Dictofon, Otter, Plaud Note ve Apple Sesli Notlar](https://artemleonich.github.io/dictofon-support/tr/guides/compare-dictofon-vs-otter-plaud-voice-memos.html)

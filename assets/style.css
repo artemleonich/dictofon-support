@@ -188,3 +188,79 @@ th{background:#1e192d}td:nth-child(2){background:#25183c}
  .actions .btn{font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Reading and listening examples */
+.jump{position:fixed;left:12px;top:10px;z-index:20;padding:12px 18px;border-radius:12px;background:var(--light);color:var(--bg);transform:translateY(-170%)}
+.jump:focus{transform:none;color:var(--bg)}
+:focus-visible{outline:3px solid #dccdff;outline-offset:5px}
+.trail{display:flex;flex-wrap:wrap;align-items:center;gap:.7em;font-size:14px;color:var(--soft);padding:22px 0 0;max-width:815px;margin-inline:auto}
+.trail+.prose,.trail+.guide .prose{padding-top:35px}
+.trail a,.field-link{color:var(--lilac);text-decoration:underline;text-underline-offset:4px}
+.trail span[aria-current]{max-width:70%}
+.field-link{margin-top:20px;display:inline-flex;line-height:1.5;min-height:40px;align-items:center;gap:10px}
+.field-link span{white-space:nowrap}
+.field,.verification,.checkpoint{border-top:1px solid var(--line);padding:clamp(40px,6vw,78px) 0;margin:0 auto}
+.field{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(230px,.7fr);gap:clamp(36px,6vw,84px);align-items:center;max-width:992px}
+.field h2,.verification h2{max-width:24ch;margin:14px 0 26px}
+.field ol{list-style:none;padding:0;counter-reset:task;font-size:17px}
+.field li{position:relative;padding-left:48px;color:var(--muted);line-height:1.65;counter-increment:task}
+.field li+li{margin-top:24px}
+.field li::before{content:counter(task);position:absolute;left:0;font-size:15px;line-height:32px;text-align:center;width:32px;border-radius:50%;background:#29203c;color:var(--lilac);font-weight:700}
+.evidence{margin:0;display:flex;flex-flow:column;align-items:center;min-width:0}
+.evidence img{max-width:100%;height:auto;display:block}
+.evidence figcaption,.caption{color:var(--soft);font-size:14px;line-height:1.55;margin-top:16px}
+.evidence figcaption strong,.caption strong{color:var(--light);font-weight:600}
+.evidence figcaption{max-width:48ch;text-align:center}
+.evidence .note-search{width:min(237px,85vw);border:1px solid #ffffff24;border-radius:26px;box-shadow:0 12px 58px #6f37b22e}
+.evidence .mac-screen{width:100%;border:1px solid #ffffff33;border-radius:16px;background:white}
+.field.desktop{grid-template-columns:minmax(0,1fr) minmax(0,1.28fr)}
+.field .kicker,.verification .kicker{color:var(--lilac);font-size:14px;letter-spacing:.04em;line-height:1.5}
+.product-line{max-width:992px;margin-inline:auto;padding:32px 0 44px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid var(--line)}
+.product-line p{font-size:14px;line-height:1.8}
+.product-line strong{font-size:19px;color:var(--light)}
+.preview-label{font-size:13px;letter-spacing:.035em;font-weight:620;color:#e3d3ff;display:inline-block;padding:3px 10px;border:1px solid #b989ff69;border-radius:12px;margin:0 .5rem .4rem 0}
+.verification,.checkpoint{max-width:815px}
+.verification p+p,.checkpoint p+p{margin-top:16px}
+.verification blockquote{margin:24px 0;border-left:3px solid var(--lilac);padding:10px 24px;background:#ffffff06}
+.verification a,.checkpoint a{display:inline-block;text-decoration:underline;text-underline-offset:4px;margin-right:1em;line-height:2.3}
+.verification time{color:var(--lilac);font-variant-numeric:tabular-nums}
+.guide .evidence{padding-bottom:46px}
+.guide .evidence img:not(.note-search){max-width:410px;width:100%;border-radius:22px}
+.guide .evidence .note-frame{width:220px}
+.duet + .caption{max-width:58ch;margin:18px 0 40px auto}
+@media(max-width:760px){.field,.field.desktop{grid-template-columns:1fr}.field li{padding-left:39px}.field li::before{width:27px;line-height:27px}.field ol{font-size:16px}.product-line{align-items:flex-start}.product-line .btn{max-width:100%;text-align:center}.trail{gap:10px;font-size:13px}.trail span[aria-current]{max-width:64%}.caption{font-size:13px}.field .evidence .note-search{width:217px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.jump:not(:focus){clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0}
+.verification del{color:#ffb5ce;text-decoration-thickness:.13em;margin-right:.1em}
+.verification ins{color:#a1f2cb;text-underline-offset:.14em}
+.verification .source-links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:24px}
+.verification .source-links a{margin:0;font-size:15px;color:var(--lilac)}
+.verification .source-links a:hover{color:var(--light)}
+
+/* Localized guides */
+.guide-references{max-width:815px;margin:0 auto 36px;line-height:1.65}
+.guide-references p+p{margin-top:10px}
+.guide-references a,.checkpoint a,.field-link{overflow-wrap:anywhere}
+.guide .prose h1,.guide h2,.guide .steps h3,.links a,.trail span{overflow-wrap:anywhere;hyphens:manual;text-wrap:balance}
+.guide:lang(ko) h1,.links:lang(ko) a{word-break:keep-all}
+.links a{gap:18px}
+.links a svg{flex-shrink:0}
+.guide .field .preview-label{margin-right:5px}
+.guide .scroll{scrollbar-color:#ba9df9 #261f37}
+#guides{scroll-margin-top:22px}
+header .guide-jump{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:740px){
+ header nav{gap:clamp(8px,3vw,15px)}
+ header .brand{font-size:18px}
+}
+@media(max-width:374px){
+ header .brand{font-size:0;gap:0}
+}
+@media(max-width:640px){
+ .guide .scroll th[scope=row],.guide .scroll thead th:first-child{position:sticky;left:0;background:#191425;box-shadow:1px 0 0 #3b334c}
+ .guide .scroll th[scope=row],.guide .scroll thead th:first-child{min-width:112px;width:30vw;max-width:130px;padding-inline:12px;overflow-wrap:anywhere;hyphens:auto}
+ .guide .prose h1{font-size:clamp(32px,9.5vw,46px)}
+ .guide .steps li{padding-left:4px}
+}
+
+.record-version{font-size:13px;text-align:center;color:var(--soft);line-height:1.5;margin-top:10px}.record-version .example-origin,.demo:has(#v1:checked,#v2:checked) .record-origin{display:none}.demo:has(#v1:checked,#v2:checked) .example-origin{display:inline}.mic35 p+p{margin-top:1em}.mic35 img,.guide .evidence img[src*="keyboard-"]{border-radius:16px}.mic35 h2{overflow-wrap:anywhere}.mic35 .field-link,.caption a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}.mic35.prose{border-top:1px solid var(--line)}
